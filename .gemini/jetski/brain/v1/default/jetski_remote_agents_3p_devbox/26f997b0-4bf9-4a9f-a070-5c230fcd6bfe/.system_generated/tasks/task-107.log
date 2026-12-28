@@ -1,0 +1,9 @@
+npm notice run the-tiny-treasure@0.0.0 dev
+npm notice run vite --port 5173 --host 0.0.0.0
+
+  VITE v8.4.6  ready in 267 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.0.2:5173/  enp0s3
+11:04:31 AM [vite] (client) page reload index.html
+11:04:31 AM [vite] (client) hmr update /src/styles/global.css

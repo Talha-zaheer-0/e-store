@@ -1,0 +1,2 @@
+npx start
+npm start

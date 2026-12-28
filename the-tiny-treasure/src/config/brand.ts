@@ -1,0 +1,21 @@
+export const BRAND = {
+  name: 'The Tiny Treasure',
+  handle: '@_thetinytreasure110',
+  instagramUrl:
+    'https://www.instagram.com/_thetinytreasure110?lqvp=MTQ1a3JoMTNpbGtqNg==',
+  tagline: 'Heritage Bridal & Everyday Fine Jewelry',
+  engineeringStandard: 'RS ZEVAR Security & Commerce Architecture',
+  siteUrl: 'https://thetinytreasure.pk',
+  city: 'Karachi, Pakistan',
+  address: 'Studio 14, Zamzama Commercial Lane 6, Phase 5, DHA, Karachi 75500',
+  email: 'care@thetinytreasure.pk',
+  customerPhone: '+92 321 555 0110',
+  wholesalePhone: '+92 300 555 0198',
+  whatsappNumber: '923215550110',
+  flatDeliveryPkr: 250,
+  freeShippingThresholdPkr: 8000,
+  returnWindowDays: 10,
+  dispatchHours: '24–48 hours across Pakistan',
+  internationalTimeline: '7–12 business days via DHL Express',
+  timezone: 'Asia/Karachi',
+} as const;
